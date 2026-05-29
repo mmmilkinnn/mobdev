@@ -1,0 +1,6 @@
+<resources>
+    <style name="Base.Theme.LAB4Chat" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.LAB4Chat" parent="Base.Theme.LAB4Chat" />
+</resources>
